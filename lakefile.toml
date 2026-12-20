@@ -1,0 +1,13 @@
+name = "bt3-lean"
+defaultTargets = ["LiftingProblem", "Check"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "LiftingProblem"
+
+[[lean_lib]]
+name = "Check"
