@@ -12,7 +12,7 @@ It follows an earlier version of the proof of Theorem A.
 
 ## What is proved
 
-Unqualified names lie in the namespace `LiftingProblem.BT3`.
+Unqualified names lie in the namespace `BrauerThrall.BT3`.
 
 - `general_perfect`: Theorem A (for left and right modules, every infinite
   dimension κ, exactly |k|^κ isomorphism classes of indecomposables) over
@@ -51,5 +51,8 @@ lake build
 
 Building `Check.lean` prints the axioms of each theorem listed above.
 
-The files `LiftingProblem/BT3*.lean` are copied without change from the
-internal repository in which they were checked on December 12, 2026.
+The files `BrauerThrall/BT3*.lean` were obtained from the files checked on
+December 12, 2026 in an internal repository by renaming the top-level
+namespace and module prefix `LiftingProblem` to `BrauerThrall`; nothing
+else was changed. This version was built, and the axioms of the theorems
+above were reported, on December 20, 2026.

@@ -1,10 +1,10 @@
-import LiftingProblem
+import BrauerThrall
 
 /-! Axioms of the declarations listed in the appendix "Scope of verification".
 Building this file prints them. Besides `propext`, `Classical.choice` and
 `Quot.sound`, the only axioms should be `Literature.*`, and no `sorryAx`. -/
 
-open LiftingProblem.BT3
+open BrauerThrall.BT3
 #print axioms general_perfect
 #print axioms general_charZero
 #print axioms general_finite
